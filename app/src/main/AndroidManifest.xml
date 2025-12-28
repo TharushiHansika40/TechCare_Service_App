@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+    <uses-permission android:name="android.permission.SEND_SMS" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.TechCareServices">
+
+        <!-- Splash Activity -->
+        <activity
+            android:name=".activities.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Login Activity -->
+        <activity
+            android:name=".activities.LoginActivity"
+            android:exported="false" />
+
+        <!-- Register Activity -->
+        <activity
+            android:name=".activities.RegisterActivity"
+            android:exported="false" />
+
+        <!-- Main Activity (Dashboard) -->
+        <activity
+            android:name=".activities.MainActivity"
+            android:exported="false" />
+
+        <!-- Service List Activity -->
+        <activity
+            android:name=".activities.ServiceListActivity"
+            android:exported="false" />
+
+        <!-- Request Service Activity -->
+        <activity
+            android:name=".activities.RequestServiceActivity"
+            android:exported="false" />
+
+        <!-- Booking Confirmation Activity -->
+        <activity
+            android:name=".activities.BookingConfirmationActivity"
+            android:exported="false" />
+
+        <!-- Booking Status Activity -->
+        <activity
+            android:name=".activities.BookingStatusActivity"
+            android:exported="false" />
+
+        <!-- Booking Detail Activity -->
+        <activity
+            android:name=".activities.BookingDetailActivity"
+            android:exported="false" />
+
+        <!-- Profile Activity -->
+        <activity
+            android:name=".activities.ProfileActivity"
+            android:exported="false" />
+
+        <!-- Support Activity -->
+        <activity
+            android:name=".activities.SupportActivity"
+            android:exported="false" />
+
+        <!-- Notifications Activity -->
+        <activity
+            android:name=".activities.NotificationsActivity"
+            android:exported="false" />
+
+        <!-- Admin Dashboard Activity -->
+        <activity
+            android:name=".activities.AdminDashboardActivity"
+            android:exported="false" />
+
+        <!-- Add Device Activity -->
+        <activity
+            android:name=".activities.AddDeviceActivity"
+            android:exported="false" />
+
+        <!-- Add Service Activity -->
+        <activity
+            android:name=".activities.AddServiceActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>

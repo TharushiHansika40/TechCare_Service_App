@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">TechCare Services</string>
+    <string name="app_description">Professional Repair Services for Electronic Devices and Home Appliances</string>
+    
+    <!-- Login Activity -->
+    <string name="login_title">TechCare Services</string>
+    <string name="email_phone_hint">Email or Phone Number</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Login</string>
+    <string name="register_link">Don\'t have an account? Register here</string>
+    <string name="create_account_button">Create New Account</string>
+    
+    <!-- Register Activity -->
+    <string name="create_account_title">Create Account</string>
+    <string name="name_hint">Full Name</string>
+    <string name="email_hint">Email Address</string>
+    <string name="phone_hint">Phone Number</string>
+    <string name="confirm_password_hint">Confirm Password</string>
+    <string name="register_button">Register</string>
+    <string name="back_to_login">Back to Login</string>
+    
+    <!-- Main Activity -->
+    <string name="welcome">Welcome</string>
+    <string name="select_device">Select a Device Type</string>
+    <string name="my_bookings">My Bookings</string>
+    <string name="my_profile">My Profile</string>
+    <string name="support_tips">Support &amp; Tips</string>
+    <string name="logout">Logout</string>
+    
+    <!-- Service Booking -->
+    <string name="service_request">Service Request</string>
+    <string name="service_details">Service Details</string>
+    <string name="estimated_cost">Estimated Cost</string>
+    <string name="your_information">Your Information</string>
+    <string name="describe_issue">Describe the issue</string>
+    <string name="choose_service_method">Choose Service Method</string>
+    <string name="home_pickup">Home Pickup</string>
+    <string name="dropoff_center">Drop-off at Service Center</string>
+    <string name="schedule_appointment">Schedule Appointment</string>
+    <string name="select_date">Select Date</string>
+    <string name="select_time">Select Time</string>
+    <string name="submit_request">Submit Service Request</string>
+    
+    <!-- Profile Activity -->
+    <string name="my_profile_title">My Profile</string>
+    <string name="update_profile">Update Profile</string>
+    
+    <!-- Support Activity -->
+    <string name="faq_title">Frequently Asked Questions</string>
+    <string name="maintenance_tips">Maintenance Tips</string>
+    
+    <!-- Status Messages -->
+    <string name="login_success">Login successful!</string>
+    <string name="registration_success">Registration successful! Please login.</string>
+    <string name="booking_confirmed">Booking Confirmed!</string>
+    <string name="continue_shopping">Continue Shopping</string>
+    
+    <!-- Admin Dashboard -->
+    <string name="select_technician">Select a technician...</string>
+    <string name="select_status">Select new status...</string>
+    <string name="admin_dashboard_title">Admin Dashboard</string>
+    <string name="manage_bookings_desc">Manage bookings, assign technicians &amp; track real-time updates</string>
+    <string name="total_bookings">Total Bookings</string>
+    <string name="active_bookings">In Progress</string>
+    <string name="pending_bookings">Pending</string>
+    <string name="technician_assignment">Assign Technician</string>
+    <string name="estimated_completion">Estimated Completion</string>
+    <string name="update_status">Update Status</string>
+    <string name="save_changes">Save</string>
+</resources>

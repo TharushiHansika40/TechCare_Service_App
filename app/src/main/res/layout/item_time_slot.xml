@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="60dp"
+    android:orientation="vertical"
+    android:padding="8dp"
+    android:layout_margin="4dp"
+    android:background="@drawable/slot_background"
+    android:gravity="center">
+
+    <TextView
+        android:id="@+id/slotText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="9:00 AM - 10:00 AM"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:textAlignment="center"
+        android:gravity="center" />
+
+</LinearLayout>
